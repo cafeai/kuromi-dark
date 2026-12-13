@@ -2,26 +2,26 @@
 
 ![Kuromi title bar artwork](art/title.webp)
 
-Kuromi naps in the Tasks sidebar and wakes up when a prompt runs. A faint diamond grid keeps table borders easy to follow. Twin Stars frame your messages, with little pixel charms on tool calls and the composer.
+Kuromi naps in the Tasks sidebar and wakes up when a prompt runs. When the task list presses down, she folds her ears, rests her chin on her paws and gives the checklist a nervous glance. A faint diamond grid keeps table borders easy to follow. Twin Stars frame your messages, with little pixel charms on tool calls and the composer.
 
 ## Install on desktop
 
-1. [Download Kuromi Dark](https://github.com/saltacc/kuromi-dark/releases/latest/download/kuromi-dark.cafe-plugin.json). Keep the file as JSON.
-2. In **Settings → Plugins**, choose **Import plugin** and select the downloaded file.
+1. [Download the Kuromi Dark ZIP](https://github.com/saltacc/kuromi-dark/releases/latest/download/kuromi-dark.cafe-plugin.zip). Leave the archive zipped.
+2. Open **Settings → Plugins → Import plugin ZIP** in Cafe Code and choose the download.
 3. Try **Play** on the Companion card to see Kuromi wake up. The preview runs locally without sending a prompt.
-4. Choose **Install**, then turn on **Kuromi Dark**. Select **Dark** under **Appearance** if you use a light system theme.
+4. Choose **Install** or **Replace**, then enable **Kuromi Dark**. Select **Dark** under **Appearance** if your system uses a light theme.
 
-Use a Cafe Code build with visual layers and plugin preview cards. To update a file install, import the newer JSON, choose **Replace**, then turn the theme back on.
+Use a Cafe Code build with ZIP imports and compact companion poses. To see the compact pose in a chat, dock Tasks beside the conversation. As the list fills up, Kuromi ducks under the divider. The tasks scroll above her. Make room and she resumes her usual pose.
 
-## Import from Git
+## Build a ZIP
 
-In the experimental package importer, choose **Add plugin** and enter the repository URL. Leave the subfolder empty.
+The [manifest](manifest.json) lives at the repository root. To package a committed change, run this from the checkout.
 
-```text
-https://github.com/saltacc/kuromi-dark
+```sh
+git archive --format=zip --output=../kuromi-dark.cafe-plugin.zip HEAD
 ```
 
-The importer reads [manifest.json](manifest.json) at the repository root and checks version tags such as `v1.2.0`. The [plugin ZIP](https://github.com/saltacc/kuromi-dark/releases/latest/download/kuromi-dark.cafe-plugin.zip) has the same layout. If your Plugins page only offers a file picker, use the desktop JSON above.
+The experimental Git importer also reads this layout. Use `https://github.com/saltacc/kuromi-dark` with the subfolder field empty. Stable version tags match the version in the manifest.
 
 ## Customize the theme
 
@@ -30,7 +30,7 @@ The importer reads [manifest.json](manifest.json) at the repository root and che
 | [palette.json](palette.json) | Canvas, panel, sidebar, text and accent colors |
 | [theme.json](theme.json) | Grid, typography, controls and sprite assignments |
 | [art/](art/) | Title strip, stars, spinner and corner charms |
-| [companion/](companion/) | Resting artwork, wake-up sequence, awake poses and return to sleep |
+| [companion/](companion/) | Resting artwork, wake-up sequence, awake poses, return to sleep and [the three compact poses](companion/pressed.json) |
 | [visuals.json](visuals.json) | Twin Stars, sent messages and attachment borders |
 | [preview.json](preview.json) | Companion and Conversation sample cards |
 

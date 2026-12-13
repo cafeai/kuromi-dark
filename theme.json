@@ -8,7 +8,8 @@
   "symbols": [
     "art/controls.json",
     "art/stars.json",
-    "companion/rest.json"
+    "companion/rest.json",
+    "companion/pressed.json"
   ],
   "toolCorners": [
     "mascot",
@@ -38,6 +39,11 @@
       "wake": "companion/wake.json",
       "awake": "companion/awake.json",
       "sleep": "companion/sleep.json"
-    }
+    },
+    "pressed": [
+      "pressed-hold",
+      "pressed-glance",
+      "pressed-blink"
+    ]
   }
 }

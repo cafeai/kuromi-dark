@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "cards": [
+    {
+      "id": "companion",
+      "title": "Companion",
+      "surface": "rail",
+      "simulate": "prompt",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Tasks"
+        },
+        {
+          "type": "activity",
+          "idle": "Ready for a prompt",
+          "running": "Working on your prompt"
+        },
+        {
+          "type": "companion"
+        },
+        {
+          "type": "meter",
+          "label": "Context window",
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "conversation",
+      "title": "Conversation",
+      "surface": "chat",
+      "blocks": [
+        {
+          "type": "frame",
+          "style": "sent",
+          "title": "Twin stars",
+          "text": "A little more starlight, please."
+        },
+        {
+          "type": "frame",
+          "style": "tools",
+          "title": "Tool calls",
+          "text": "Updated stars.json"
+        },
+        {
+          "type": "frame",
+          "style": "composer",
+          "title": "Next prompt",
+          "text": "Make them twinkle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "palette": "palette.json",
+  "wallpaper": "diamond-grid",
+  "chrome": "pixel",
+  "typeface": "rounded",
+  "spinnerMotion": "sweep",
+  "titleBar": "art/title.webp",
+  "symbols": [
+    "art/controls.json",
+    "art/stars.json",
+    "companion/rest.json"
+  ],
+  "toolCorners": [
+    "mascot",
+    "skull",
+    "glint",
+    "heart"
+  ],
+  "composerCorners": [
+    "star",
+    "heart",
+    "bandage",
+    "glint"
+  ],
+  "spinner": "spinner",
+  "cornerSparkle": "sparkles",
+  "sidebarStars": [
+    "stars",
+    320,
+    448
+  ],
+  "railCompanion": {
+    "body": "rest",
+    "foreground": "paws",
+    "dream": "dream",
+    "badge": "badge",
+    "running": {
+      "wake": "companion/wake.json",
+      "awake": "companion/awake.json",
+      "sleep": "companion/sleep.json"
+    }
+  }
+}

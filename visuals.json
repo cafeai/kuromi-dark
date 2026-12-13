@@ -1,0 +1,146 @@
+{
+  "styles": [
+    {
+      "target": "sentMessage",
+      "scheme": "dark",
+      "background": "#100e19",
+      "border": "#9079b4",
+      "radius": 5,
+      "glow": "#9f7af521"
+    },
+    {
+      "target": "attachment",
+      "scheme": "dark",
+      "radius": 3,
+      "border": "#67577d"
+    }
+  ],
+  "art": [
+    {
+      "id": "starlight",
+      "pixel": true,
+      "width": 12,
+      "height": 12,
+      "paths": [
+        [
+          "#cdafff",
+          "M5 1H7V2H6V4H5V5H4V6H2V7H1V5H3V4H4V3H5ZM7 3H8V4H7ZM8 4H9V5H8ZM9 7V6h1V5h1V7ZM9 7V8H8V9H7v2H5V10H6V8H7V7ZM3 7H4V8H3ZM4 8H5V9H4Z"
+        ],
+        [
+          "#eddcff",
+          "M6 2H7V4H6ZM7 4H8V5H7ZM8 5h2V6H9V7H7V8H6V6H8ZM4 5H5V6H4ZM2 6H3V7H2ZM4 7H5V8H4ZM5 8H6v2H5Z"
+        ],
+        [
+          "#fff8ff",
+          "M5 4H7V5H8V6H6V8H5V7H3V6H5Z"
+        ]
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "target": "sentMessage",
+      "scheme": "dark",
+      "anchor": "top-left",
+      "x": 1,
+      "y": 1,
+      "size": 22,
+      "art": "starlight",
+      "animation": {
+        "seconds": 6.8,
+        "frames": [
+          {
+            "opacity": 0.94
+          },
+          {
+            "opacity": 0.68
+          },
+          {
+            "opacity": 1
+          },
+          {
+            "opacity": 0.98
+          }
+        ]
+      }
+    },
+    {
+      "target": "sentMessage",
+      "scheme": "dark",
+      "anchor": "bottom-right",
+      "x": -2,
+      "y": -1,
+      "size": 17,
+      "art": "starlight",
+      "animation": {
+        "seconds": 5.6,
+        "frames": [
+          {
+            "opacity": 0.94
+          },
+          {
+            "opacity": 0.68
+          },
+          {
+            "opacity": 1
+          },
+          {
+            "opacity": 0.98
+          }
+        ]
+      }
+    },
+    {
+      "target": "sentMessage",
+      "scheme": "dark",
+      "anchor": "bottom-right",
+      "x": 6,
+      "y": -9,
+      "size": 8,
+      "art": "starlight",
+      "animation": {
+        "seconds": 4.3,
+        "frames": [
+          {
+            "opacity": 0.94
+          },
+          {
+            "opacity": 0.68
+          },
+          {
+            "opacity": 1
+          },
+          {
+            "opacity": 0.98
+          }
+        ]
+      }
+    },
+    {
+      "target": "sentMessage",
+      "scheme": "dark",
+      "anchor": "bottom-right",
+      "x": 8,
+      "y": 7,
+      "size": 7,
+      "art": "starlight",
+      "animation": {
+        "seconds": 5.2,
+        "frames": [
+          {
+            "opacity": 0.94
+          },
+          {
+            "opacity": 0.68
+          },
+          {
+            "opacity": 1
+          },
+          {
+            "opacity": 0.98
+          }
+        ]
+      }
+    }
+  ]
+}

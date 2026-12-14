@@ -5,7 +5,7 @@
       "id": "companion",
       "title": "Companion",
       "surface": "rail",
-      "simulate": "prompt",
+      "simulate": "reasoning",
       "blocks": [
         {
           "type": "heading",
@@ -14,7 +14,7 @@
         {
           "type": "activity",
           "idle": "Ready for a prompt",
-          "running": "Working on your prompt"
+          "running": "Thinking under the stars"
         },
         {
           "type": "companion"
@@ -28,7 +28,7 @@
     },
     {
       "id": "conversation",
-      "title": "Conversation",
+      "title": "Compaction",
       "surface": "chat",
       "blocks": [
         {
@@ -46,8 +46,53 @@
         {
           "type": "frame",
           "style": "composer",
+          "title": "Compacting context",
+          "text": "Fold these notes into one little letter."
+        }
+      ],
+      "simulate": "compacting"
+    },
+    {
+      "id": "after-hours",
+      "title": "Background work",
+      "surface": "rail",
+      "simulate": "background",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Tasks"
+        },
+        {
+          "type": "activity",
+          "idle": "All quiet",
+          "running": "A task is still running"
+        },
+        {
+          "type": "companion"
+        },
+        {
+          "type": "meter",
+          "label": "Context window",
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "title": "All done",
+      "simulate": "completed",
+      "surface": "chat",
+      "blocks": [
+        {
+          "type": "activity",
+          "idle": "Waiting for a reply",
+          "running": "Reply complete"
+        },
+        {
+          "type": "frame",
+          "style": "composer",
           "title": "Next prompt",
-          "text": "Make them twinkle"
+          "text": "Ask anything"
         }
       ]
     }

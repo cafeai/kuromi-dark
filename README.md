@@ -4,14 +4,21 @@
 
 Kuromi naps in the Tasks sidebar and wakes up when a prompt runs. When the task list presses down, she folds her ears, rests her chin on her paws and gives the checklist a nervous glance. A faint diamond grid keeps table borders easy to follow. Twin Stars frame your messages, with little pixel charms on tool calls and the composer.
 
+## Reactions
+
+- Watch the top edge of the composer. Linked stars appear while connecting, a paper plane carries a steer, a wand taps for tools, a key asks for approval and a speech bubble marks a question.
+- During compaction, a stack of notes folds into a heart-sealed letter. A winged heart lands after a successful reply. Stopping leaves a bandaged heart. An error shakes a broken one.
+- In the Tasks rail, a crystal ball floats during reasoning, a quill writes replies and a crescent rocks during a rest. A little winged heart keeps watch over background tasks and a pair of stars follows active subagents.
+- A warm stripe marks low quota. Each chat uses only the states Cafe reports. Some providers announce compaction only at the end, and others don't report it. Reduced motion keeps the charms still.
+
 ## Install on desktop
 
-1. [Download the Kuromi Dark ZIP](https://github.com/saltacc/kuromi-dark/releases/latest/download/kuromi-dark.cafe-plugin.zip). Leave the archive zipped.
-2. Open **Settings → Plugins → Import plugin ZIP** in Cafe Code and choose the download.
-3. Try **Play** on the Companion card to see Kuromi wake up. The preview runs locally without sending a prompt.
-4. Choose **Install** or **Replace**, then enable **Kuromi Dark**. Select **Dark** under **Appearance** if your system uses a light theme.
+1. Open **Settings → Plugins** and import from Git using `https://github.com/cafeai/kuromi-dark`. Leave the subfolder empty.
+2. Try **Play** on the preview cards to see a few reactions without sending a prompt.
+3. Choose **Install** or **Replace**, enable **Kuromi Dark** and select **Dark** under **Appearance**.
+4. Dock Tasks beside a conversation to see the companion. She ducks under the divider when the list fills up.
 
-Use a Cafe Code build with ZIP imports and compact companion poses. To see the compact pose in a chat, dock Tasks beside the conversation. As the list fills up, Kuromi ducks under the divider. The tasks scroll above her. Make room and she resumes her usual pose.
+Version 1.4.0 requires a Cafe Code build with the new thread states. For older builds, use [1.3.1](https://github.com/cafeai/kuromi-dark/tree/v1.3.1). The original artwork comes from [saltacc/kuromi-dark](https://github.com/saltacc/kuromi-dark).
 
 ## Build a ZIP
 
@@ -21,7 +28,7 @@ The [manifest](manifest.json) lives at the repository root. To package a committ
 git archive --format=zip --output=../kuromi-dark.cafe-plugin.zip HEAD
 ```
 
-The experimental Git importer also reads this layout. Use `https://github.com/saltacc/kuromi-dark` with the subfolder field empty. Stable version tags match the version in the manifest.
+Import the ZIP to test local changes. Git installs follow stable version tags matching the manifest, so edits in the checkout require a new import or a tagged update.
 
 ## Customize the theme
 
@@ -31,8 +38,8 @@ The experimental Git importer also reads this layout. Use `https://github.com/sa
 | [theme.json](theme.json) | Grid, typography, controls and sprite assignments |
 | [art/](art/) | Title strip, stars, spinner and corner charms |
 | [companion/](companion/) | Resting artwork, wake-up sequence, awake poses, return to sleep and [the three compact poses](companion/pressed.json) |
-| [visuals.json](visuals.json) | Twin Stars, sent messages and attachment borders |
-| [preview.json](preview.json) | Companion and Conversation sample cards |
+| [visuals.json](visuals.json) | Reaction sprites, motion frames, borders and Twin Stars |
+| [preview.json](preview.json) | Local preview cards for thinking, compaction, background work and completion |
 
 The theme contains local artwork and declarative settings. Cafe handles the animation timing and reduced motion.
 

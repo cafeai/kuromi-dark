@@ -82,7 +82,23 @@
       "glow": "#ffbba01c"
     }
   ],
+  "icons": [
+    {
+      "name": "circle-check",
+      "scheme": "dark",
+      "art": "solid-heart"
+    }
+  ],
   "art": [
+    {
+      "id": "solid-heart",
+      "pixel": true,
+      "width": 16,
+      "height": 16,
+      "paths": [
+        ["#bea4ff", "M1 3H3V2H6V3H7V4H9V3H10V2H13V3H15V8H14V9H13V10H12V11H11V12H10V13H9V14H7V13H6V12H5V11H4V10H3V9H2V8H1Z"]
+      ]
+    },
     {
       "id": "starlight",
       "pixel": true,

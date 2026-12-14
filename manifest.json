@@ -2,7 +2,7 @@
   "format": 2,
   "id": "kuromi-dark",
   "name": "Kuromi Dark",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "visualApi": 1,
   "description": "Starlit panels, a sleepy companion and tiny pixel charms that follow each chat from first prompt to final reply.",
   "preview": "preview.json",

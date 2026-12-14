@@ -18,7 +18,9 @@ Kuromi naps in the Tasks sidebar and wakes up when a prompt runs. When the task 
 3. Choose **Install** or **Replace**, enable **Kuromi Dark** and select **Dark** under **Appearance**.
 4. Dock Tasks beside a conversation to see the companion. She ducks under the divider when the list fills up.
 
-Version 1.4.0 requires a Cafe Code build with the new thread states. For older builds, use [1.3.1](https://github.com/cafeai/kuromi-dark/tree/v1.3.1). The original artwork comes from [saltacc/kuromi-dark](https://github.com/saltacc/kuromi-dark).
+Version 1.4.1 uses a solid pixel heart for completed tasks and other `circle-check` icons in dark mode. When updating from 1.4.0, review the new icon in **Settings → Plugins**, choose **Replace**, then enable Kuromi Dark again.
+
+Version 1.4.1 requires a Cafe Code build with the new thread states. For older builds, use [1.3.1](https://github.com/cafeai/kuromi-dark/tree/v1.3.1). The original artwork comes from [saltacc/kuromi-dark](https://github.com/saltacc/kuromi-dark).
 
 ## Build a ZIP
 
